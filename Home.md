@@ -1,4 +1,5 @@
 Welcome to the about wiki!
 
-- [Venga Operation Wiki](venga/operation/home)
+- [Venga Wiki](venga)
+- [Venga Operation Wiki](venga/operation)
 
